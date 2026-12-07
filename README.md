@@ -51,6 +51,7 @@ AgriGuide is a prototype designed to provide farmers with accessible agriculture
 
 ## 🏗️ Project Structure
 
+```text
 AgriGuide/
 ├── src/
 │   ├── main/
@@ -74,6 +75,7 @@ AgriGuide/
 ├── mvnw
 ├── mvnw.cmd
 └── README.md
+```
 
 ## ⚙️ Setup and Run Locally
 
