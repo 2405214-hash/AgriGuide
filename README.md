@@ -52,41 +52,28 @@ AgriGuide is a prototype designed to provide farmers with accessible agriculture
 ## 🏗️ Project Structure
 
 AgriGuide/
-│
 ├── src/
 │   ├── main/
 │   │   ├── java/com/agriguide/agriguide/
 │   │   │   ├── controller/
-│   │   │   │   ├── CropDetectionController.java
-│   │   │   │   ├── FarmingAdvisoryController.java
-│   │   │   │   ├── MarketPriceController.java
-│   │   │   │   └── PmKisanController.java
 │   │   │   └── AgriGuideApplication.java
 │   │   └── resources/
-│   │       └── application.properties
 │   └── test/
-│
 ├── crop-detection-python/
 │   ├── main.py
 │   └── models/
-│
 ├── frontend/
 │   ├── index.html
-│   ├── package.json
-│   ├── vite.config.js
 │   └── src/
 │       ├── main.js
 │       └── style.css
-│
 ├── screenshots/
 │   ├── dashboard.jpeg
 │   └── agent-workspace.jpeg
-│
 ├── pom.xml
 ├── mvnw
 ├── mvnw.cmd
 └── README.md
-
 
 ## ⚙️ Setup and Run Locally
 
